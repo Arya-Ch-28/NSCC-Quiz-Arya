@@ -41,7 +41,7 @@ for q in questions:
   print(q["question"])
   for option in q["options"]:
       print(option)
-  answer = "Enter your answer choice: "
+  answer = input("Enter your answer choice: ")
   user_answer.append(answer)
   if answer == q["answer"]:
       score += 1
