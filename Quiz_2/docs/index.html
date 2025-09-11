@@ -48,22 +48,21 @@
 
     <script>
       function checkAnswers() {
-      
+
+        // initializing the options provided and the score
         let answers = ["A", "C", "B", "C", "A"];
         let score = 0;
+
+        //using loop to check every question and answer selected 
         for (let i = 1; i <= answers.length; i++) {
           let choice = document.querySelector(`input[name="q${i}"]:checked`);
           if (choice && choice.value === answers[i-1]) {
             score++;
           }
         }
-        document.getElementById("result").innerText =
-          "Your score: " + score + " out of " + answers.length;
+        document.getElementById("result").innerText = "Your score: " + score + " out of " + answers.length; // calculating the score based on the answers provided
         }
     </script>
 
-
-    
-    
   </body>
 </html>
