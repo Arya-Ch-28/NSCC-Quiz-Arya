@@ -29,4 +29,21 @@ questions = [
   }
 
 # Main Program
-  
+
+# Initializing user input and score 
+
+score = 0
+user_answer = []
+
+# Using loop to ask questions one after another while displaying their options
+
+for i in questions:
+  print(q["question"])
+	for option in q["options"]:
+		print(options)
+	answer = "Enter your answer choice: "
+	user_answer.append(answer)
+	if answer == q["answer"]:
+		score += 1
+	
+
