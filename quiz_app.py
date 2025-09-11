@@ -4,27 +4,27 @@
 questions = [
   {
     "question" : "What is the tallest mountain in the world?",
-    "options" : ["Mount Everest", "Kilamanjaro", "Annapurna", "Lhotse"],
+    "options" : ["A. Mount Everest", "B. Kilamanjaro", "C. Annapurna", "D. Lhotse"],
     "answer" : "A"
   },
   {
     "question" : "What is the full form of the UN?",
-    "options" : ["Unified Nepal", "United Nationality", "United Nations", "Unappealing Necklace"],
+    "options" : ["A. Unified Nepal", "B. United Nationality", "C. United Nations", "D. Unappealing Necklace"],
     "answer" : "C"
   },
   {
     "question" : "Who developed the theory of relativity?",
-    "options" : ["Newton", "Einstein", "G. Galelio", "Arya Chataut"],
+    "options" : ["A. Newton", "B. Einstein", "C. G. Galelio", "D. Arya Chataut"],
     "answer" : "B"
   },
   { 
     "question" : "What is the largest ocean in the world?",
-    "options" : ["Atlantic Ocean", "Indian Ocean", "Pascific Ocean", "Arctic Ocean"],
+    "options" : ["A. Atlantic Ocean", "B. Indian Ocean", "C. Pascific Ocean", "D. Arctic Ocean"],
     "answer" : "C"
   },
   {
     "question" : "Who invented the telephone?",
-    "options" : ["Alexander Graham Bell", "Nikola Tesla", "Alex Turing", "Picaso"],
+    "options" : ["A. Alexander Graham Bell", "B. Nikola Tesla", "C. Alex Turing", "D. Picaso"],
     "answer" : "A"
   }
 ]
@@ -49,3 +49,8 @@ for q in questions:
 # Displaying the final score
 print(f"The final score is {score} out of {len(questions)}")
 
+# For displaying the correct answers for the wrongly answered questions
+
+for i, q in enumerate(questions):
+  if user_answer[i] != q["answer"]:
+    print(f"{q["question"]} -  {q["answer"]}")
